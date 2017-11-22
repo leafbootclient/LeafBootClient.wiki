@@ -1,0 +1,3 @@
+This wiki is the the guide to make an operating system with LeafBootClient.
+
+To make an Operating System there is a few things you need. The first thing you need is an entry-point. An entry-point is coded in Assembly. Assembly is a very low level language but, luckily LeafBootClient has gotten the entry-point for you. All you have to do create a C file and the entry-point will run for you. Though, there are a few rules that you have to follow in your C file. THIS WIKI IS WORK IN PROGRESS
